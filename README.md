@@ -1,16 +1,41 @@
-## Hi there 👋
+# César Ribeiro
 
-<!--
-**ribeirocesar-dev/ribeirocesar-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer focused on Java and Spring Boot.
 
-Here are some ideas to get you started:
+Currently studying software architecture, APIs, authentication, and scalable backend systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Backend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,express" />
+</p>
+
+## Frontend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,vite,html,css" />
+</p>
+
+## Database & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,git" />
+</p>
+
+## Currently Learning
+
+- Microservices
+- System Design
+- Cloud Infrastructure
+- Messaging Systems
+
+## Experience
+
+Currently developing backend applications involving:
+
+- REST APIs
+- Authentication and authorization
+- MQTT communication
+- Database modeling
+- Real-time systems
+- Spring Boot applications
