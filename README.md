@@ -24,6 +24,11 @@ Software Engineering Student @ CEFET-MG | Backend Developer
   <img src="https://skillicons.dev/icons?i=git,github,postman" />
 </p>
 
+**Currently Studying**
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,redis,rabbitmq" />
+</p>
+
 **Sometimes Play With**
 <p>
   <img src="https://skillicons.dev/icons?i=cpp,godot" />
