@@ -1,41 +1,38 @@
 # César Ribeiro
 
-Backend developer focused on Java and Spring Boot.
+Software Engineering Student @ CEFET-MG | Backend Developer
 
-Currently studying software architecture, APIs, authentication, and scalable backend systems.
+**Contact:**  
+[LinkedIn](https://linkedin.com/in/cesar-cribeiro) | [Email](mailto:cesar2cribeiro@gmail.com) | [Live Project](https://conecte.coiiote.com)
 
-## Backend
+---
 
+### Tech Stack
+
+**Backend & Cloud**
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,express" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,java,spring,postgres,mysql,nginx" />
 </p>
 
-## Frontend
-
+**Frontend**
 <p>
-  <img src="https://skillicons.dev/icons?i=react,vite,html,css" />
+  <img src="https://skillicons.dev/icons?i=react,vite,js,html,css" />
 </p>
 
-## Database & Tools
-
+**Tools & Testing**
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,git" />
+  <img src="https://skillicons.dev/icons?i=git,github,postman" />
 </p>
 
-## Currently Learning
+**Sometimes Play With**
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,godot" />
+</p>
 
-- Microservices
-- System Design
-- Cloud Infrastructure
-- Messaging Systems
+---
 
-## Experience
+### What I'm Doing
 
-Currently developing backend applications involving:
-
-- REST APIs
-- Authentication and authorization
-- MQTT communication
-- Database modeling
-- Real-time systems
-- Spring Boot applications
+- **Lead Developer @ Projeto Conecte (FAPEMIG):** Building a full-stack IoT telemetry platform using Node.js, MQTT, React, PostgreSQL, Nginx, and AWS S3.
+- **Problem Solving:** Implementing algorithms and data structure solutions in C++.
+- **Current Focus:** Deepening knowledge in Microservices, System Design, Unit/Integration Testing (Vitest), and Spring Security.
